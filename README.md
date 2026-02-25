@@ -143,3 +143,5 @@ Art by: ejm97 on ascii.co.uk
 AI container technology:
 1. Library: [llama-cpp-python](https://github.com/abetlen/llama-cpp-python)
 2. Large Language Model: [Vicuna LLM](https://lmsys.org/blog/2023-03-30-vicuna/)
+
+Do not taunt Happy Fun Ball.
